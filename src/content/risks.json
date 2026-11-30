@@ -1,0 +1,12 @@
+{
+  "id": "risks",
+  "heading": "Risk register",
+  "intro": "What could go wrong, how likely it is, and how I'd handle it.",
+  "gate": {
+    "title": "Curious about the risk analysis?",
+    "text": "Contact me and I'll guide you through the impact matrix. Happy to walk you through it 😉",
+    "emailLabel": "Email me",
+    "emailSubject": "I'd love to see the risk analysis",
+    "linkedinLabel": "Say hi on LinkedIn"
+  }
+}

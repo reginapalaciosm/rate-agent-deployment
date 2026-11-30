@@ -1,0 +1,11 @@
+{
+  "id": "contact",
+  "heading": "Contact",
+  "intro": "",
+  "placeholder": "Contact details coming soon.",
+  "links": [
+    { "label": "Email", "href": "mailto:regina.palacios.m@gmail.com" },
+    { "label": "LinkedIn", "href": "https://www.linkedin.com/in/regina-palacios-menendez/" },
+    { "label": "CV", "href": "" }
+  ]
+}

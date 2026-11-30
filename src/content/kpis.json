@@ -1,0 +1,192 @@
+{
+  "id": "kpis",
+  "heading": "What we measure",
+  "intro": "The following KPIs will be reviewed weekly. The baseline is measured during Discovery, in weeks 1–2, before the agent touches anything. The controlled pilot starts in week 7 and go-live is in week 9.",
+  "tilesLabel": "Headline KPIs at week 12",
+  "tiles": [
+    {
+      "id": "reply-time",
+      "label": "Median time to first quote",
+      "value": "< 10 min",
+      "comparison": "Baseline: 6 h",
+      "note": "Customers often book with whoever answers first."
+    },
+    {
+      "id": "same-day",
+      "label": "Requests answered the same day",
+      "value": "99%",
+      "comparison": "Baseline: 45%",
+      "note": "No rate request waits until tomorrow."
+    },
+    {
+      "id": "no-edit",
+      "label": "Agent drafts sent with no edits",
+      "value": "70%",
+      "comparison": "Pilot start: 40%",
+      "note": "Shows how far specialists trust the drafts."
+    },
+    {
+      "id": "rate-accuracy",
+      "label": "Rate retrieval accuracy",
+      "value": "98%",
+      "comparison": "Pilot start: 90%",
+      "note": "The right rate, valid on the cargo-ready date, picked first time."
+    },
+    {
+      "id": "adoption",
+      "label": "Standard requests handled through the agent",
+      "value": "80%",
+      "comparison": "Baseline: 0%",
+      "note": "Shows the team actually uses the agent day to day."
+    }
+  ],
+  "labels": {
+    "showTable": "Show as table",
+    "showChart": "Show as chart",
+    "weekColumn": "Week",
+    "weekShort": "W{n}",
+    "weekLong": "Week {n}"
+  },
+  "charts": [
+    {
+      "id": "reply-time",
+      "title": "Time to first quote",
+      "description": "Median minutes from email received to first quote sent, by week.",
+      "summary": "Line chart: median time to first quote stays near the 6-hour baseline until the pilot in week 7, drops sharply after go-live in week 9 and reaches under 10 minutes by week 12.",
+      "seriesLabel": "Median time to first quote",
+      "unit": "min",
+      "baselineValue": 360,
+      "baselineLabel": "Baseline",
+      "markers": [
+        {
+          "week": 7,
+          "label": "Pilot"
+        },
+        {
+          "week": 9,
+          "label": "Go-live"
+        }
+      ],
+      "series": [
+        {
+          "week": 1,
+          "value": 362
+        },
+        {
+          "week": 2,
+          "value": 355
+        },
+        {
+          "week": 3,
+          "value": 360
+        },
+        {
+          "week": 4,
+          "value": 358
+        },
+        {
+          "week": 5,
+          "value": 361
+        },
+        {
+          "week": 6,
+          "value": 357
+        },
+        {
+          "week": 7,
+          "value": 330
+        },
+        {
+          "week": 8,
+          "value": 310
+        },
+        {
+          "week": 9,
+          "value": 60
+        },
+        {
+          "week": 10,
+          "value": 25
+        },
+        {
+          "week": 11,
+          "value": 14
+        },
+        {
+          "week": 12,
+          "value": 9
+        }
+      ]
+    },
+    {
+      "id": "same-day",
+      "title": "Requests answered the same day",
+      "description": "Share of rate requests that get a quote on the day they arrive, by week.",
+      "summary": "Line chart: requests answered the same day stay near the 45% baseline until the pilot in week 7, then rise to 99% by week 12.",
+      "seriesLabel": "Answered the same day",
+      "unit": "%",
+      "baselineValue": 45,
+      "baselineLabel": "Baseline",
+      "markers": [
+        {
+          "week": 7,
+          "label": "Pilot"
+        },
+        {
+          "week": 9,
+          "label": "Go-live"
+        }
+      ],
+      "series": [
+        {
+          "week": 1,
+          "value": 45
+        },
+        {
+          "week": 2,
+          "value": 46
+        },
+        {
+          "week": 3,
+          "value": 44
+        },
+        {
+          "week": 4,
+          "value": 45
+        },
+        {
+          "week": 5,
+          "value": 47
+        },
+        {
+          "week": 6,
+          "value": 45
+        },
+        {
+          "week": 7,
+          "value": 52
+        },
+        {
+          "week": 8,
+          "value": 55
+        },
+        {
+          "week": 9,
+          "value": 85
+        },
+        {
+          "week": 10,
+          "value": 94
+        },
+        {
+          "week": 11,
+          "value": 97
+        },
+        {
+          "week": 12,
+          "value": 99
+        }
+      ]
+    }
+  ]
+}

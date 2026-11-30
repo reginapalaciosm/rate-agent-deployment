@@ -1,0 +1,220 @@
+{
+  "id": "sop",
+  "heading": "How a rate request flows",
+  "intro": "The standard operating procedure for the ocean desk once the agent is live. Open a step to see who owns it and when it goes to a person.",
+  "labels": {
+    "owner": "Owner",
+    "tools": "Tools",
+    "escalate": "Escalate when"
+  },
+  "steps": [
+    {
+      "title": "Request arrives",
+      "summary": "A customer emails the shared quotes inbox. The agent picks it up within a minute.",
+      "owner": "Agent",
+      "tools": "Shared quotes inbox",
+      "escalateWhen": "The email is not a rate request (booking, complaint, invoice). It goes to the normal queue."
+    },
+    {
+      "title": "Extract the details",
+      "summary": "The agent reads the email and attachments and fills in lanes, equipment, dates, Incoterms and commodity.",
+      "owner": "Agent",
+      "tools": "Email body, PDF and Excel attachments",
+      "escalateWhen": "A required field is missing. The agent drafts a clarifying question for the quotation specialist to send."
+    },
+    {
+      "title": "Identify the customer and their rules",
+      "summary": "The agent recognises the sender, finds their account and loads their pricing rules: contract or spot customer, margin, preferred carriers, which charges to include, and the quote format and validity.",
+      "owner": "Agent",
+      "tools": "CargoWise customer account, customer SOP",
+      "escalateWhen": "The sender isn't a known customer, or their account is on credit hold. It goes to a quotation specialist."
+    },
+    {
+      "title": "Build the price",
+      "summary": "Using the RMS, tariff sheets, surcharge tables and local charges, the agent picks rates valid on the cargo-ready date, adds every surcharge and local charge, converts the currency and applies the customer's margin. If several carriers fit, the customer's rules decide which one to offer.",
+      "owner": "Agent",
+      "tools": "RMS, tariff sheets, surcharge tables, local charges, trucking tariffs",
+      "escalateWhen": "No valid rate on the cargo-ready date, hazardous or oversized cargo, or the margin falls below the customer's minimum. It goes to the pricing lead."
+    },
+    {
+      "title": "Review and approve",
+      "summary": "A quotation specialist checks the draft, edits it if needed and approves it.",
+      "owner": "Quotation specialist",
+      "tools": "Agent review screen",
+      "escalateWhen": "The price is more than 5% away from the last quote to this customer. The pricing lead does a second check."
+    },
+    {
+      "title": "Send",
+      "summary": "The approved quote goes out from the quotation specialist's own email address, with a validity date.",
+      "owner": "Quotation specialist",
+      "tools": "Shared quotes inbox, TMS",
+      "escalateWhen": "The customer replies with a counter-offer. The quotation specialist handles it and the agent logs it."
+    },
+    {
+      "title": "Follow up and learn",
+      "summary": "The agent nudges the quotation specialist after 48 hours without a reply and logs the win or loss.",
+      "owner": "Agent and quotation specialist",
+      "tools": "TMS, weekly KPI report",
+      "escalateWhen": "The same lane keeps needing edits. It is flagged for the weekly review."
+    }
+  ],
+  "demo": {
+    "heading": "Try it: from email to draft quote",
+    "intro": "Step through one made-up rate request to see what the agent does at each stage.",
+    "stagesLabel": "Demo steps",
+    "stages": [
+      {
+        "id": "email",
+        "label": "1. Email arrives",
+        "status": "Step 1 of 3: the inbound email."
+      },
+      {
+        "id": "extract",
+        "label": "2. Customer and details",
+        "status": "Step 2 of 3: the customer the agent recognised and the details it extracted."
+      },
+      {
+        "id": "draft",
+        "label": "3. Draft quote",
+        "status": "Step 3 of 3: the draft quote, waiting for review."
+      }
+    ],
+    "controls": {
+      "back": "Back",
+      "next": "Next step",
+      "restart": "Start again"
+    },
+    "email": {
+      "heading": "Inbound email",
+      "fromLabel": "From",
+      "from": "anna@wobblyshelf.example",
+      "toLabel": "To",
+      "to": "quotes@shiphappens.example",
+      "subjectLabel": "Subject",
+      "subject": "RFQ: 2x40HC Shanghai to Hamburg, ready mid Jan",
+      "receivedLabel": "Received",
+      "received": "Tuesday, 09:14",
+      "body": [
+        "Hi team,",
+        "Could you please quote 2 x 40' HC from Shanghai to Hamburg, FOB Shanghai?",
+        "Cargo is flat-pack furniture, approx. 18 t per container, non-hazardous. Cargo ready 15 January.",
+        "We need delivery to our warehouse in Hamburg-Billbrook. Please send an all-in price incl. THC at destination.",
+        "Thanks!",
+        "Anna, Wobbly Shelf Furniture Ltd"
+      ]
+    },
+    "extraction": {
+      "heading": "What the agent recognised and extracted",
+      "intro": "Each line shows where it came from: the sender's address or the words in the email.",
+      "fieldLabel": "Field",
+      "valueLabel": "Value",
+      "sourceLabel": "Found in email",
+      "fields": [
+        {
+          "label": "Customer",
+          "value": "Wobbly Shelf Furniture Ltd · contract customer · 12% margin",
+          "source": "From: anna@wobblyshelf.example"
+        },
+        {
+          "label": "Origin port",
+          "value": "Shanghai (CNSHA)",
+          "source": "from Shanghai"
+        },
+        {
+          "label": "Destination port",
+          "value": "Hamburg (DEHAM)",
+          "source": "to Hamburg"
+        },
+        {
+          "label": "Equipment",
+          "value": "2 × 40' High Cube",
+          "source": "2 x 40' HC"
+        },
+        {
+          "label": "Incoterms",
+          "value": "FOB Shanghai",
+          "source": "FOB Shanghai"
+        },
+        {
+          "label": "Commodity",
+          "value": "Flat-pack furniture, non-hazardous",
+          "source": "flat-pack furniture … non-hazardous"
+        },
+        {
+          "label": "Weight",
+          "value": "About 18 t per container",
+          "source": "approx. 18 t per container"
+        },
+        {
+          "label": "Cargo ready",
+          "value": "15 January",
+          "source": "Cargo ready 15 January"
+        },
+        {
+          "label": "On-carriage",
+          "value": "Truck to Hamburg-Billbrook",
+          "source": "delivery to our warehouse in Hamburg-Billbrook"
+        },
+        {
+          "label": "Price scope",
+          "value": "All-in incl. destination THC",
+          "source": "all-in price incl. THC at destination"
+        }
+      ],
+      "missing": "Nothing is missing, so no clarifying question is needed."
+    },
+    "draft": {
+      "heading": "Draft quote",
+      "status": "Draft: waiting for quotation specialist approval",
+      "toLabel": "To",
+      "to": "anna@wobblyshelf.example",
+      "subjectLabel": "Subject",
+      "subject": "Re: RFQ: 2x40HC Shanghai to Hamburg, ready mid Jan",
+      "greeting": "Hi Anna,",
+      "intro": "Thanks for your request. Here is our offer:",
+      "columns": {
+        "item": "Item",
+        "basis": "Basis",
+        "amount": "Amount"
+      },
+      "lines": [
+        {
+          "item": "Ocean freight Shanghai → Hamburg",
+          "basis": "2 × USD 2,450",
+          "amount": "USD 4,900"
+        },
+        {
+          "item": "Low-sulphur surcharge (LSS)",
+          "basis": "2 × USD 310",
+          "amount": "USD 620"
+        },
+        {
+          "item": "Terminal handling Hamburg",
+          "basis": "2 × EUR 295",
+          "amount": "EUR 590"
+        },
+        {
+          "item": "Customs clearance",
+          "basis": "Per shipment",
+          "amount": "EUR 95"
+        },
+        {
+          "item": "Truck to Hamburg-Billbrook",
+          "basis": "2 × EUR 380",
+          "amount": "EUR 760"
+        }
+      ],
+      "totalLabel": "Total",
+      "total": "USD 5,520 + EUR 1,445",
+      "terms": [
+        "Valid until 31 December, subject to space and equipment availability.",
+        "Transit time about 34 days port to port."
+      ],
+      "signoff": [
+        "Best regards,",
+        "Ocean desk, Ship Happens Forwarding GmbH, Hamburg"
+      ],
+      "reviewNote": "In the real flow, a quotation specialist reviews, edits and approves this before anything is sent."
+    }
+  }
+}

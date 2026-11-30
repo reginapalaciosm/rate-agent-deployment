@@ -1,0 +1,32 @@
+{
+  "eyebrow": "Deployment plan · 1 branch · 12 weeks",
+  "title": "An AI rate request agent at Ship Happens Forwarding's Hamburg branch",
+  "summary": "A phased plan to take the ocean desk at Ship Happens Forwarding from a crowded inbox to same-hour quotes. Measured against a clean baseline.",
+  "statsLabel": "Target outcomes by week 12",
+  "stats": [
+    {
+      "value": "< 10 min",
+      "label": "median time to first quote reply, down from 6 h"
+    },
+    {
+      "value": "70%",
+      "label": "of agent drafts sent with no edits"
+    },
+    {
+      "value": "98%",
+      "label": "rate retrieval accuracy: the right rate picked first time"
+    }
+  ],
+  "ctas": [
+    {
+      "label": "See the roadmap",
+      "href": "#roadmap",
+      "primary": true
+    },
+    {
+      "label": "Get in touch",
+      "href": "#contact",
+      "primary": false
+    }
+  ]
+}

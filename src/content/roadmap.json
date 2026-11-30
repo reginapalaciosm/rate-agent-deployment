@@ -1,0 +1,660 @@
+{
+  "id": "roadmap",
+  "heading": "Deployment roadmap",
+  "intro": "Four stages, each ending in an exit gate (◆). Select a stage to see its workstreams, activities and deliverables. The week-by-week plan follows below.",
+  "stagesLabel": "Deployment stages",
+  "totalWeeks": 12,
+  "currentWeek": 1,
+  "labels": {
+    "stageNumber": "0{n}",
+    "workstreamShort": "WS{n}",
+    "objective": "Objective",
+    "workstreams": "Workstreams",
+    "activities": "Activities",
+    "deliverables": "Key deliverables",
+    "gate": "Exit gate",
+    "responsible": "Responsible",
+    "supporting": "Supporting",
+    "dependsOn": "Depends on",
+    "dependencies": "Dependencies",
+    "progress": "{done} of {total} tasks done",
+    "stageProgress": "{done} of {total} tasks",
+    "overall": "Overall progress",
+    "todayNote": "Illustrative status: today is week {n}.",
+    "resetNote": "Ticks reset when you reload the page.",
+    "reset": "Reset progress",
+    "waitingOn": "Waits on {list}",
+    "weekShort": "W{n}",
+    "weekNumber": "{n}",
+    "today": "Today",
+    "rowLabel": "Workstream {n}: {name}. {weeks}. {status}. {done} of {total} tasks done.",
+    "status": {
+      "complete": "Complete",
+      "inProgress": "In progress",
+      "notStarted": "Not started"
+    },
+    "legend": {
+      "label": "Legend",
+      "planned": "Planned work",
+      "buffer": "Buffer week",
+      "today": "Today",
+      "milestone": "Milestones"
+    },
+    "selectHint": "Select a stage to see its workstreams, activities and deliverables."
+  },
+  "stages": [
+    {
+      "id": "discovery",
+      "number": 1,
+      "name": "Discovery",
+      "tag": "Understand",
+      "tagline": "Understand the customer",
+      "weeks": "Weeks 1–2",
+      "objective": "Agree on the problem, the pilot scope, the resources needed and how success will be measured.",
+      "note": "For Ship Happens Forwarding: one Hamburg branch, ocean freight quotations and selected customer accounts.",
+      "gate": "Ship Happens Forwarding and the AI vendor agree on the problem, pilot scope, required resources and measurable success criteria.",
+      "changeManagement": {
+        "title": "Understand user concerns",
+        "text": "Interview quotation specialists, surface concerns early and pick process champions."
+      }
+    },
+    {
+      "id": "pov",
+      "number": 2,
+      "name": "Proof of Value",
+      "tag": "Demonstrate",
+      "tagline": "Demonstrate measurable value",
+      "weeks": "Weeks 2–7",
+      "objective": "Show, with evidence, that the agent works reliably and improves the quotation process.",
+      "note": "Judged on technical validation and measurable operational results, not only on whether the agent can produce a quote. Integration is light here: approved systems, read-only where possible.",
+      "gate": "Ship Happens Forwarding has evidence that the agent works reliably within the agreed scope and delivers enough business value to justify production.",
+      "changeManagement": {
+        "title": "Involve users in validation",
+        "text": "Quotation specialists test the drafts, and their feedback shapes the configuration."
+      }
+    },
+    {
+      "id": "iteration",
+      "number": 3,
+      "name": "Iteration",
+      "tag": "Optimize",
+      "tagline": "Optimize and prepare for production",
+      "weeks": "Weeks 6–10",
+      "objective": "Make the agent production-ready, prepare the team and launch for the whole ocean desk.",
+      "note": "Iteration starts during the Proof of Value, so fixes don't wait for the gate. Controlled pilot (week 7): 2 specialists and selected customers. Production go-live (week 9): the whole ocean desk.",
+      "gate": "The solution is stable, critical issues are resolved, users are prepared, and Ship Happens Forwarding agrees that normal operations can take over.",
+      "changeManagement": {
+        "title": "Build trust and readiness",
+        "text": "Train users, explain new responsibilities and set up support. The agent drafts; the specialist decides and hits send."
+      }
+    },
+    {
+      "id": "scale",
+      "number": 4,
+      "name": "Scale",
+      "tag": "Expand",
+      "tagline": "Expand the value",
+      "weeks": "Weeks 11–12, then rollout waves",
+      "objective": "Roll the agent out to every branch and find the next workflows worth automating.",
+      "note": "The scale decision in week 12 starts a wave-by-wave rollout to all 12 branches. Win rate is confirmed in a review in week 16.",
+      "gate": "New branches are onboarded successfully and keep reaching the agreed performance and adoption targets.",
+      "changeManagement": {
+        "title": "Drive lasting adoption",
+        "text": "Develop local champions, onboard new teams and track adoption by branch and user."
+      }
+    }
+  ],
+  "workstreams": [
+    {
+      "id": "kickoff",
+      "number": 1,
+      "stageId": "discovery",
+      "name": "Kickoff and scope",
+      "weeks": "Weeks 1–2",
+      "startWeek": 1,
+      "endWeek": 2,
+      "bufferWeeks": [],
+      "activities": [
+        {
+          "text": "Review the signed agreement and objectives",
+          "done": true
+        },
+        {
+          "text": "Confirm sponsor, stakeholders and responsibilities",
+          "done": true
+        },
+        {
+          "text": "Hold the kickoff meeting",
+          "done": false
+        },
+        {
+          "text": "Agree pilot branch, workflows and systems",
+          "done": false
+        },
+        {
+          "text": "Define success criteria and baseline KPIs",
+          "done": false
+        }
+      ],
+      "deliverables": [
+        "Project charter",
+        "Scope and success criteria"
+      ],
+      "responsible": "Implementation manager (AI vendor)",
+      "supporting": [
+        "Branch manager (sponsor)",
+        "Account lead (AI vendor)"
+      ],
+      "dependsOn": [],
+      "dependencies": [
+        "Signed agreement handed over from the sales team"
+      ]
+    },
+    {
+      "id": "assessment",
+      "number": 2,
+      "stageId": "discovery",
+      "name": "Process and readiness assessment",
+      "weeks": "Weeks 1–2",
+      "startWeek": 1,
+      "endWeek": 2,
+      "bufferWeeks": [],
+      "activities": [
+        {
+          "text": "Interview quotation specialists and the pricing team",
+          "done": false
+        },
+        {
+          "text": "Map the current (AS-IS) quotation process",
+          "done": false
+        },
+        {
+          "text": "List pain points and exceptions",
+          "done": false
+        },
+        {
+          "text": "Assess IT, data and security requirements",
+          "done": false
+        },
+        {
+          "text": "Check integrations and team availability",
+          "done": false
+        }
+      ],
+      "deliverables": [
+        "Process map",
+        "Readiness assessment"
+      ],
+      "responsible": "Implementation manager (AI vendor)",
+      "supporting": [
+        "Ocean desk team lead",
+        "Pricing lead",
+        "IT lead"
+      ],
+      "dependsOn": [],
+      "dependencies": [
+        "Interview slots booked at kickoff"
+      ]
+    },
+    {
+      "id": "design",
+      "number": 3,
+      "stageId": "pov",
+      "name": "Solution design and configuration",
+      "weeks": "Weeks 3–5",
+      "startWeek": 3,
+      "endWeek": 5,
+      "bufferWeeks": [],
+      "activities": [
+        {
+          "text": "Configure the agent for ocean freight quotations",
+          "done": false
+        },
+        {
+          "text": "Set pricing rules and local charges",
+          "done": false
+        },
+        {
+          "text": "Define how exceptions are handled",
+          "done": false
+        },
+        {
+          "text": "Set approval logic and human approval points",
+          "done": false
+        },
+        {
+          "text": "Turn the desk's SOPs into agent instructions",
+          "done": false
+        }
+      ],
+      "deliverables": [
+        "Configuration specification"
+      ],
+      "responsible": "Deployment engineer (AI vendor)",
+      "supporting": [
+        "Pricing lead",
+        "Ocean desk team lead"
+      ],
+      "dependsOn": [
+        "assessment"
+      ],
+      "dependencies": [
+        "Process map and exception list from Discovery",
+        "About half a day per week from the pricing lead"
+      ]
+    },
+    {
+      "id": "integration",
+      "number": 4,
+      "stageId": "pov",
+      "name": "Technical integration",
+      "weeks": "Weeks 2–5, plus 1 buffer week",
+      "startWeek": 2,
+      "endWeek": 6,
+      "bufferWeeks": [
+        6
+      ],
+      "activities": [
+        {
+          "text": "Request access to Outlook, RMS, CargoWise and SharePoint",
+          "done": false
+        },
+        {
+          "text": "Connect approved systems, read-only where possible",
+          "done": false
+        },
+        {
+          "text": "Map data between systems",
+          "done": false
+        },
+        {
+          "text": "Validate permissions",
+          "done": false
+        },
+        {
+          "text": "Run technical tests",
+          "done": false
+        }
+      ],
+      "deliverables": [
+        "Tested integrations"
+      ],
+      "responsible": "Deployment engineer (AI vendor)",
+      "supporting": [
+        "IT lead",
+        "Security officer"
+      ],
+      "dependsOn": [
+        "kickoff"
+      ],
+      "dependencies": [
+        "Access approved by IT and security",
+        "Full production connections follow in Launch and hypercare"
+      ]
+    },
+    {
+      "id": "validation",
+      "number": 5,
+      "stageId": "pov",
+      "name": "Validation and controlled pilot",
+      "weeks": "Weeks 5–7",
+      "startWeek": 5,
+      "endWeek": 7,
+      "bufferWeeks": [],
+      "activities": [
+        {
+          "text": "Test standard requests",
+          "done": false
+        },
+        {
+          "text": "Test exceptions: missing data, expired rates, surcharge gaps",
+          "done": false
+        },
+        {
+          "text": "Run user acceptance testing with quotation specialists",
+          "done": false
+        },
+        {
+          "text": "Resolve defects",
+          "done": false
+        },
+        {
+          "text": "Run a controlled pilot with 2 specialists and selected customers",
+          "done": false
+        },
+        {
+          "text": "Compare pilot results against the baseline",
+          "done": false
+        }
+      ],
+      "deliverables": [
+        "UAT results",
+        "Proof of Value report"
+      ],
+      "responsible": "Ocean desk team lead",
+      "supporting": [
+        "Quotation specialists",
+        "Deployment engineer (AI vendor)",
+        "Implementation manager (AI vendor)"
+      ],
+      "dependsOn": [
+        "design",
+        "integration"
+      ],
+      "dependencies": [
+        "About 1 hour a day from each tester"
+      ]
+    },
+    {
+      "id": "optimization",
+      "number": 6,
+      "stageId": "iteration",
+      "name": "Performance optimization",
+      "weeks": "Weeks 6–10",
+      "startWeek": 6,
+      "endWeek": 10,
+      "bufferWeeks": [],
+      "activities": [
+        {
+          "text": "Review agent sessions and specialist edits",
+          "done": false
+        },
+        {
+          "text": "Fix recurring errors",
+          "done": false
+        },
+        {
+          "text": "Improve exception handling",
+          "done": false
+        },
+        {
+          "text": "Release configuration updates",
+          "done": false
+        }
+      ],
+      "deliverables": [
+        "Optimization backlog"
+      ],
+      "responsible": "Deployment engineer (AI vendor)",
+      "supporting": [
+        "Pricing lead",
+        "Quotation specialists"
+      ],
+      "dependsOn": [
+        "design"
+      ],
+      "dependencies": [
+        "Feedback from validation and the controlled pilot"
+      ]
+    },
+    {
+      "id": "training",
+      "number": 7,
+      "stageId": "iteration",
+      "name": "Training and adoption",
+      "weeks": "Weeks 7–9",
+      "startWeek": 7,
+      "endWeek": 9,
+      "bufferWeeks": [],
+      "activities": [
+        {
+          "text": "Train all quotation specialists",
+          "done": false
+        },
+        {
+          "text": "Update SOPs and escalation guidance",
+          "done": false
+        },
+        {
+          "text": "Name a champion for the desk",
+          "done": false
+        },
+        {
+          "text": "Set adoption targets per user",
+          "done": false
+        }
+      ],
+      "deliverables": [
+        "Training materials",
+        "Adoption plan"
+      ],
+      "responsible": "Ocean desk team lead",
+      "supporting": [
+        "Implementation manager (AI vendor)",
+        "Desk champion"
+      ],
+      "dependsOn": [
+        "validation"
+      ],
+      "dependencies": [
+        "Training slots booked with the whole desk"
+      ]
+    },
+    {
+      "id": "launch",
+      "number": 8,
+      "stageId": "iteration",
+      "name": "Launch and hypercare",
+      "weeks": "Weeks 8–10",
+      "startWeek": 8,
+      "endWeek": 10,
+      "bufferWeeks": [],
+      "activities": [
+        {
+          "text": "Agree the support model and ownership",
+          "done": false
+        },
+        {
+          "text": "Complete security and go-live checks",
+          "done": false
+        },
+        {
+          "text": "Connect production systems",
+          "done": false
+        },
+        {
+          "text": "Go live for the whole ocean desk",
+          "done": false
+        },
+        {
+          "text": "Monitor daily and handle incidents",
+          "done": false
+        },
+        {
+          "text": "Hand over to normal operations",
+          "done": false
+        }
+      ],
+      "deliverables": [
+        "Go-live readiness approval",
+        "Hypercare report"
+      ],
+      "responsible": "Implementation manager (AI vendor)",
+      "supporting": [
+        "Branch manager (sponsor)",
+        "IT lead",
+        "Deployment engineer (AI vendor)"
+      ],
+      "dependsOn": [
+        "validation",
+        "training"
+      ],
+      "dependencies": [
+        "Proof of Value gate passed",
+        "Week 8 includes slack for final fixes"
+      ]
+    },
+    {
+      "id": "rollout",
+      "number": 9,
+      "stageId": "scale",
+      "name": "Rollout and replication",
+      "weeks": "Weeks 11–12, then waves",
+      "startWeek": 11,
+      "endWeek": 12,
+      "bufferWeeks": [],
+      "activities": [
+        {
+          "text": "Prioritize branches, teams and customer accounts",
+          "done": false
+        },
+        {
+          "text": "Plan the rollout waves",
+          "done": false
+        },
+        {
+          "text": "Package integrations, configuration templates and training",
+          "done": false
+        },
+        {
+          "text": "Write the deployment playbook",
+          "done": false
+        }
+      ],
+      "deliverables": [
+        "Rollout roadmap",
+        "Deployment playbook"
+      ],
+      "responsible": "Implementation manager (AI vendor)",
+      "supporting": [
+        "Branch manager (sponsor)",
+        "Account lead (AI vendor)"
+      ],
+      "dependsOn": [
+        "launch"
+      ],
+      "dependencies": [
+        "Hypercare report and stable results at the pilot branch"
+      ]
+    },
+    {
+      "id": "expansion",
+      "number": 10,
+      "stageId": "scale",
+      "name": "Use-case expansion",
+      "weeks": "Weeks 11–12, then ongoing",
+      "startWeek": 11,
+      "endWeek": 12,
+      "bufferWeeks": [],
+      "activities": [
+        {
+          "text": "Collect ideas for new workflows",
+          "done": false
+        },
+        {
+          "text": "Assess which other AI agents could help",
+          "done": false
+        },
+        {
+          "text": "Estimate the value of each use case",
+          "done": false
+        },
+        {
+          "text": "Build the expansion business case",
+          "done": false
+        }
+      ],
+      "deliverables": [
+        "Expansion business case"
+      ],
+      "responsible": "Account lead (AI vendor)",
+      "supporting": [
+        "Branch manager (sponsor)",
+        "Pricing lead"
+      ],
+      "dependsOn": [
+        "launch"
+      ],
+      "dependencies": [
+        "Results from the pilot branch"
+      ]
+    }
+  ],
+  "rollout": {
+    "heading": "Rollout to all branches",
+    "intro": "Each wave reuses the playbook, integrations and training, so it gets faster.",
+    "columns": {
+      "wave": "Wave",
+      "weeks": "Weeks",
+      "branches": "Branches"
+    },
+    "waves": [
+      {
+        "name": "Pilot",
+        "weeks": "1–12",
+        "branches": "Hamburg"
+      },
+      {
+        "name": "Wave 1",
+        "weeks": "13–18",
+        "branches": "Bremen, Düsseldorf"
+      },
+      {
+        "name": "Wave 2",
+        "weeks": "19–24",
+        "branches": "Frankfurt, Munich, Rotterdam, Antwerp"
+      },
+      {
+        "name": "Wave 3",
+        "weeks": "25–30",
+        "branches": "Berlin, Stuttgart, Milan, Barcelona, Gdańsk"
+      }
+    ]
+  },
+  "changeManagement": {
+    "heading": "Change management runs through every stage",
+    "intro": "It is not a single step. Each stage has its own focus.",
+    "keyMessage": "The agent drafts. The specialist decides and hits send. People keep their commercial judgement."
+  },
+  "loop": {
+    "heading": "Continuous improvement loop",
+    "intro": "Runs from the first week and keeps going after go-live. Improvements feed the branch's agent and the playbook for the next branches.",
+    "steps": [
+      {
+        "title": "Monitor",
+        "text": "Agent performance, errors, speed and adoption"
+      },
+      {
+        "title": "Collect feedback",
+        "text": "Quotation specialists, managers and customers"
+      },
+      {
+        "title": "Identify improvements",
+        "text": "Recurring issues, new needs and process gaps"
+      },
+      {
+        "title": "Implement and validate",
+        "text": "Configuration, workflow or product changes, tested before release"
+      }
+    ],
+    "repeat": "Then back to Monitor"
+  },
+  "gantt": {
+    "heading": "Week-by-week plan",
+    "intro": "The 10 workstreams across the 12-week pilot. Selecting a stage above highlights its workstreams.",
+    "milestones": [
+      {
+        "week": 2,
+        "label": "Scope agreed"
+      },
+      {
+        "week": 7,
+        "label": "Value proven"
+      },
+      {
+        "week": 9,
+        "label": "Go-live"
+      },
+      {
+        "week": 12,
+        "label": "Scale decision"
+      }
+    ],
+    "tableCaption": "Workstreams by week",
+    "columns": {
+      "workstream": "Workstream",
+      "stage": "Stage",
+      "weeks": "Weeks"
+    }
+  }
+}

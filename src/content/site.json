@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "title": "Rate request AI agent at Ship Happens Forwarding: a 12-week deployment plan",
+    "description": "An interactive mock plan for rolling out an AI rate request agent at one freight forwarder branch. Personal project, illustrative data."
+  },
+  "brand": "Rate agent rollout plan",
+  "skipLink": "Skip to content",
+  "menu": {
+    "label": "Main",
+    "open": "Menu",
+    "close": "Close"
+  },
+  "nav": [
+    { "id": "roadmap", "label": "Roadmap" },
+    { "id": "sop", "label": "How it works" },
+    { "id": "kpis", "label": "KPIs" },
+    { "id": "risks", "label": "Risks" },
+    { "id": "contact", "label": "Contact" }
+  ],
+  "labels": {
+    "illustrative": "Illustrative data",
+    "simulated": "Simulated demo, not the real product",
+    "proposed": "Proposed timeline"
+  },
+  "footer": {
+    "lines": [
+      "Personal project by Regina Palacios. Not affiliated with or endorsed by any company.",
+      "Ship Happens Forwarding GmbH, Wobbly Shelf Furniture Ltd and everyone named here are fictional.",
+      "All numbers on this page are illustrative data."
+    ]
+  }
+}
